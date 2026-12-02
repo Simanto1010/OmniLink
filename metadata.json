@@ -1,0 +1,6 @@
+{
+  "name": "OmniLink",
+  "description": "Client-side AI hub with local-only encrypted OAuth token vault, connected AI status dashboard, and global API quota meter.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

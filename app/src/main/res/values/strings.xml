@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">OmniLink</string>
+    <string name="hub_tagline">NEURAL OAUTH HUB</string>
+    <string name="sign_in_headline">Connect Every AI\nWith One Tap</string>
+    <string name="sign_in_subhead">Authorize once with Google. OmniLink provisions and rotates OAuth tokens silently in the background—no manual API keys.</string>
+    <string name="sign_in_with_google">Sign in with Google</string>
+    <string name="sign_in_local_notice">On-device OAuth session mode active • AES-256 encrypted locally</string>
+    <string name="oauth_consent_title">Google OAuth Consent</string>
+    <string name="oauth_consent_subtitle">Grant OmniLink background token lifecycle access to connect your AI services seamlessly.</string>
+    <string name="oauth_grant_continue">Continue as Google User</string>
+    <string name="oauth_cancel">Cancel</string>
+
+    <string name="nav_hub">Hub</string>
+    <string name="nav_session">OAuth</string>
+
+    <string name="quota_card_title">Global Neural Quota</string>
+    <string name="quota_card_subtitle">Live consumption across seamlessly linked models</string>
+    <string name="quota_used_label">CONSUMED</string>
+    <string name="quota_remaining_label">AVAILABLE</string>
+    <string name="quota_simulate_all">Run Unified Pulse</string>
+    <string name="quota_reset_action">Reset</string>
+
+    <string name="services_title">Connected Services</string>
+    <string name="services_subtitle">Background OAuth tokens synced automatically</string>
+    <string name="filter_all">All</string>
+    <string name="filter_active">Live</string>
+    <string name="filter_inactive">Standby</string>
+    <string name="status_active">SYNCED</string>
+    <string name="status_inactive">STANDBY</string>
+    <string name="ping_provider">Send Pulse</string>
+
+    <string name="oauth_lifecycle_title">Background OAuth Engine</string>
+    <string name="oauth_lifecycle_subtitle">Zero manual keys • Silent PKCE rotation &amp; encrypted on-device storage</string>
+    <string name="refresh_tokens_now">Rotate OAuth Tokens Now</string>
+    <string name="sign_out_action">Sign Out &amp; Clear Session</string>
+</resources>
